@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta Galeazzi Light & Clean */
+  --color-galeazzi-slate: #1E293B;     /* Pizarra oscuro para textos y footer */
+  --color-galeazzi-red: #B91C1C;       /* Rojo vibrante y profesional */
+  --color-galeazzi-bg: #F8FAFC;        /* Gris súper claro/celeste para fondos suaves */
+  --color-galeazzi-white: #FFFFFF;     /* Blanco puro */
+  
+  --spacing-30: 7.5rem;
+  
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-galeazzi-bg text-galeazzi-slate font-body antialiased selection:bg-galeazzi-red selection:text-white; }
+  h1, h2, h3, h4 { @apply font-heading tracking-tight; }
+}
+
+@layer components {
+  .btn-red {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-galeazzi-red text-white text-xs font-semibold uppercase tracking-widest transition-all duration-300 border border-transparent hover:bg-galeazzi-slate hover:border-galeazzi-slate;
+  }
+  .btn-outline-red {
+    @apply inline-flex items-center justify-center px-8 py-4 border border-galeazzi-red text-galeazzi-red text-xs font-semibold uppercase tracking-widest transition-all duration-300 hover:bg-galeazzi-red hover:text-white;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto px-8 lg:px-12;
+  }
+  
+  /* Header Scrolled ahora es Blanco Cristal */
+  .header-scrolled {
+    @apply bg-white/95 backdrop-blur-md border-b border-gray-200 py-2 shadow-xl shadow-gray-200/50;
+  }
+}
+
+.reveal-element {
+  opacity: 0; transform: translateY(30px); transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal-element.is-visible { opacity: 1; transform: translateY(0); }
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+
+@keyframes subtle-float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(1deg); }
+}
+.animate-subtle-float { animation: subtle-float 6s ease-in-out infinite; }

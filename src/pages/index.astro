@@ -1,0 +1,402 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const practicas = [
+  { num: '01', title: 'Accidentes de Trabajo (ART)', desc: 'Representación frente a rechazos de siniestros, altas médicas prematuras y determinación de incapacidad física o psicológica. Exigimos la reparación integral y justa.' },
+  { num: '02', title: 'Enfermedades Profesionales', desc: 'Reclamos por patologías derivadas de las tareas laborales habituales (ej. hernias, hipoacusia) o el ambiente de trabajo. Revertimos los dictámenes de las Comisiones Médicas.' },
+  { num: '03', title: 'Despidos y Trabajo no Registrado', desc: 'Defensa implacable ante despidos sin causa, trabajo "en negro" parcial o total, y falsos monotributos. Calculamos y reclamamos hasta el último peso que le corresponde.' },
+  { num: '04', title: 'Diferencias Salariales', desc: 'Acciones legales por liquidaciones incorrectas, horas extras impagas, falta de pago de aportes previsionales y encuadramientos sindicales erróneos.' }
+];
+---
+
+<Layout 
+  title="Galeazzi & Asociados | Abogados Laborales y ART" 
+  description="Estudio Jurídico Dr. Mario Bernardo Galeazzi. Especialistas en derecho laboral y reclamos contra ART. Excelencia comprobada."
+>
+  <section id="inicio" class="relative bg-galeazzi-bg min-h-screen flex items-center pt-30 pb-20 overflow-hidden border-b border-gray-200">
+    <div class="absolute inset-0 z-0">
+      <div class="absolute inset-0 bg-white/80 z-10 backdrop-blur-[2px]"></div>
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80" alt="Galeazzi Abogados Oficina" class="w-full h-full object-cover grayscale opacity-50"/>
+    </div>
+
+    <div class="container-custom relative z-10 flex flex-col md:flex-row items-start md:items-center gap-16 w-full">
+      <div class="w-full md:w-3/5 space-y-8 flex flex-col items-start">
+        <div class="inline-flex items-center gap-4 reveal-element">
+          <span class="w-12 h-px bg-galeazzi-red block"></span>
+          <span class="text-galeazzi-slate text-[10px] font-bold uppercase tracking-[0.25em]">Defensa Laboral Estricta</span>
+        </div>
+
+        <h1 class="text-5xl md:text-6xl lg:text-[5.5rem] font-heading font-bold text-galeazzi-slate leading-[1.05] tracking-tight reveal-element delay-100 text-left">
+          Su esfuerzo, <br/>
+          <span class="italic font-normal text-galeazzi-red">nuestro respaldo.</span>
+        </h1>
+
+        <p class="text-base md:text-lg text-galeazzi-slate/80 font-light leading-relaxed max-w-lg reveal-element delay-200 text-left">
+          Litigamos exclusivamente en defensa de los trabajadores. Obligamos a las ART y empleadores a cumplir la ley y pagar la indemnización que corresponde.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-6 pt-4 reveal-element delay-300 items-start sm:items-center w-full">
+          <a href="#contacto" class="btn-red shadow-xl shadow-galeazzi-red/20">Evaluar mi Caso</a>
+          
+          <div class="flex items-center gap-4 bg-white shadow-lg border border-gray-100 p-3 pl-4 pr-6 rounded-sm">
+            <span class="text-galeazzi-slate text-3xl font-heading font-bold">4.9</span>
+            <div class="flex flex-col">
+              <div class="flex text-galeazzi-red gap-0.5">
+                {Array(5).fill('').map((_, i)=>(
+                  <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20">
+                    {i === 4 ? 
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/> : 
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                    }
+                  </svg>
+                ))}
+              </div>
+              <span class="text-galeazzi-slate/60 text-[8px] uppercase tracking-widest mt-1">38 Reseñas en Google</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden md:block md:w-2/5 relative reveal-element delay-300">
+         <div class="aspect-[3/4] border-l-4 border-b-4 border-galeazzi-red p-6 relative bg-white shadow-2xl">
+            <div class="w-full h-full border border-gray-100 bg-galeazzi-bg p-8 flex flex-col justify-center text-center">
+                <span class="font-heading text-3xl text-galeazzi-slate italic opacity-90 leading-relaxed">"La ley protege a quien la ejerce con firmeza."</span>
+                <span class="text-galeazzi-red text-[10px] uppercase tracking-widest font-bold mt-8">— Dr. Mario B. Galeazzi</span>
+            </div>
+         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="estudio" class="py-24 lg:py-32 bg-white relative overflow-hidden">
+    
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-galeazzi-bg opacity-50 z-0 hidden lg:block"></div>
+
+    <div class="container-custom relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      
+      <div class="lg:col-span-5 relative reveal-element">
+        
+        <div class="absolute -top-4 -left-4 w-full h-full border border-galeazzi-red/20 z-0 hidden md:block"></div>
+        <div class="absolute -bottom-6 -right-6 w-2/3 h-2/3 bg-galeazzi-bg z-0 hidden md:block"></div>
+        
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" alt="Dr. Galeazzi - Filosofía de Trabajo" class="w-full aspect-[4/5] object-cover grayscale relative z-10 shadow-2xl"/>
+        
+        <div class="absolute -right-8 bottom-12 z-20 bg-white p-5 shadow-xl border-l-4 border-galeazzi-red hidden lg:flex items-center gap-4">
+           <span class="text-galeazzi-slate font-heading font-bold text-3xl">100%</span>
+           <span class="text-[9px] uppercase tracking-widest text-galeazzi-slate/60 leading-tight font-bold">Defensa<br/>del Trabajador</span>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 lg:col-start-7 space-y-8 reveal-element delay-100">
+        <div>
+          <span class="text-galeazzi-red text-[10px] font-bold uppercase tracking-[0.25em] block mb-4">Filosofía de Trabajo</span>
+          <h2 class="text-4xl md:text-5xl lg:text-6xl font-heading text-galeazzi-slate leading-[1.1] tracking-tight">
+            Autoridad en <br/>
+            <span class="italic text-galeazzi-red font-normal">derecho laboral.</span>
+          </h2>
+        </div>
+        
+        <p class="text-base md:text-lg text-galeazzi-slate/80 font-light leading-relaxed">
+          Un accidente de trabajo o un despido alteran por completo su vida. No somos intermediarios ni aceptamos la primera oferta de las aseguradoras. Litigamos para maximizar su reparación integral.
+        </p>
+
+        <div class="space-y-6 pt-4 border-t border-gray-100">
+          
+          <div class="flex items-start gap-4 group">
+            <div class="w-6 h-6 rounded-full bg-galeazzi-bg flex items-center justify-center shrink-0 mt-1 group-hover:bg-galeazzi-red transition-colors duration-300">
+              <svg class="w-3 h-3 text-galeazzi-red group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-galeazzi-slate text-lg mb-1">Litigio sin concesiones</h4>
+              <p class="text-sm font-light text-galeazzi-slate/70 leading-relaxed">Neutralizamos las maniobras dilatorias de las ART con absoluta agresividad técnica.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 group">
+            <div class="w-6 h-6 rounded-full bg-galeazzi-bg flex items-center justify-center shrink-0 mt-1 group-hover:bg-galeazzi-red transition-colors duration-300">
+              <svg class="w-3 h-3 text-galeazzi-red group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-galeazzi-slate text-lg mb-1">Honorarios a resultado</h4>
+              <p class="text-sm font-light text-galeazzi-slate/70 leading-relaxed">Asumimos el riesgo. Nuestros honorarios se cobran únicamente si usted gana su caso.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pt-6 flex items-center gap-4 reveal-element delay-200">
+           <div class="w-12 h-px bg-galeazzi-red/30"></div>
+           <span class="font-heading italic text-xl text-galeazzi-slate">Dr. Mario Bernardo Galeazzi</span>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <section id="practica" class="py-24 lg:py-32 bg-galeazzi-bg border-y border-gray-200">
+    <div class="container-custom">
+      
+      <div class="text-center mb-16 lg:mb-24 reveal-element">
+        <span class="text-galeazzi-red text-[10px] font-bold uppercase tracking-[0.25em] block mb-4">Áreas de Intervención</span>
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-heading text-galeazzi-slate tracking-tight leading-[1.1]">
+          Especialistas en <br/>
+          <span class="italic text-galeazzi-red font-normal">conflictos laborales.</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-start">
+        {practicas.map((p, index) => (
+          <div class="accordion-item bg-white border border-gray-200 border-l-4 border-l-transparent rounded-sm transition-all duration-500 hover:shadow-lg hover:border-gray-300 cursor-pointer overflow-hidden reveal-element" style={`transition-delay: ${index * 100}ms;`}>
+            
+            <div class="accordion-header p-6 lg:p-8 flex items-center justify-between gap-4 select-none">
+              <div class="flex items-center gap-6">
+                <div class="accordion-icon w-14 h-14 shrink-0 bg-galeazzi-bg text-galeazzi-red flex items-center justify-center font-heading text-2xl rounded-sm transition-colors duration-500">
+                  {p.num}
+                </div>
+                <h3 class="accordion-title text-xl lg:text-2xl font-heading font-bold text-galeazzi-slate transition-colors duration-500 pr-2">
+                  {p.title}
+                </h3>
+              </div>
+              <div class="accordion-chevron text-galeazzi-slate/40 transition-transform duration-500 shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+              </div>
+            </div>
+
+            <div class="accordion-content grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]">
+              <div class="overflow-hidden">
+                <div class="px-6 pb-8 lg:px-8 pl-[6.5rem]">
+                  <p class="text-sm font-light text-galeazzi-slate/80 leading-relaxed mb-6">
+                    {p.desc}
+                  </p>
+                  <div class="flex items-center gap-3">
+                    <span class="w-6 h-px bg-galeazzi-red block"></span>
+                    <a href="#contacto" class="text-[10px] uppercase tracking-[0.2em] font-bold text-galeazzi-red hover:text-galeazzi-slate transition-colors">
+                      Consultar este caso
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </section>
+
+  <section id="proceso" class="py-24 lg:py-32 bg-white relative overflow-hidden">
+    <div class="container-custom">
+      
+      <div class="text-center mb-16 lg:mb-24 reveal-element">
+        <span class="text-galeazzi-red text-[10px] font-bold uppercase tracking-[0.25em] block mb-4">Metodología de Acción</span>
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-heading text-galeazzi-slate tracking-tight leading-[1.1]">
+          Transparencia y <br/>
+          <span class="italic text-galeazzi-red font-normal">resultados.</span>
+        </h2>
+      </div>
+
+      <div class="relative">
+        <div class="hidden md:block absolute top-10 left-12 right-12 h-px bg-gray-200 z-0"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-8 relative z-10">
+          
+          <div class="group relative bg-white reveal-element delay-100">
+            <div class="w-20 h-20 bg-galeazzi-bg border-4 border-white rounded-full flex items-center justify-center mb-8 mx-auto md:mx-0 shadow-lg shadow-gray-100 group-hover:bg-galeazzi-red transition-colors duration-500 relative z-10">
+              <span class="font-heading text-2xl font-bold text-galeazzi-slate group-hover:text-white transition-colors duration-500">01</span>
+            </div>
+            <div class="text-center md:text-left pr-0 md:pr-6">
+              <h3 class="text-xl font-heading font-bold text-galeazzi-slate mb-4">Evaluación sin cargo</h3>
+              <p class="text-sm font-light text-galeazzi-slate/70 leading-relaxed">
+                Analizamos su caso en detalle, revisamos la documentación y le explicamos sus derechos. Determinamos la viabilidad del reclamo y la indemnización real que le corresponde por ley.
+              </p>
+            </div>
+          </div>
+
+          <div class="group relative bg-white reveal-element delay-200">
+            <div class="w-20 h-20 bg-galeazzi-bg border-4 border-white rounded-full flex items-center justify-center mb-8 mx-auto md:mx-0 shadow-lg shadow-gray-100 group-hover:bg-galeazzi-red transition-colors duration-500 relative z-10">
+              <span class="font-heading text-2xl font-bold text-galeazzi-slate group-hover:text-white transition-colors duration-500">02</span>
+            </div>
+            <div class="text-center md:text-left pr-0 md:pr-6">
+              <h3 class="text-xl font-heading font-bold text-galeazzi-slate mb-4">Estrategia e intimación</h3>
+              <p class="text-sm font-light text-galeazzi-slate/70 leading-relaxed">
+                Asumimos su representación inmediata. Intimamos a la ART o a su empleador buscando un acuerdo rápido y favorable, pero con la firmeza técnica de ir a juicio si la oferta es insuficiente.
+              </p>
+            </div>
+          </div>
+
+          <div class="group relative bg-white reveal-element delay-300">
+            <div class="w-20 h-20 bg-galeazzi-bg border-4 border-white rounded-full flex items-center justify-center mb-8 mx-auto md:mx-0 shadow-lg shadow-gray-100 group-hover:bg-galeazzi-red transition-colors duration-500 relative z-10">
+              <span class="font-heading text-2xl font-bold text-galeazzi-slate group-hover:text-white transition-colors duration-500">03</span>
+            </div>
+            <div class="text-center md:text-left pr-0 md:pr-6">
+              <h3 class="text-xl font-heading font-bold text-galeazzi-slate mb-4">Resolución y cobro</h3>
+              <p class="text-sm font-light text-galeazzi-slate/70 leading-relaxed">
+                Usted cobra su indemnización. Operamos bajo el sistema de Cuota Litis: nuestros honorarios se cobran única y exclusivamente en el momento en que usted recibe su dinero.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="contacto" class="py-24 lg:py-32 bg-galeazzi-slate relative overflow-hidden border-t-4 border-galeazzi-red">
+    
+    <div class="absolute top-0 right-0 w-1/2 h-full bg-white/5 skew-x-[-20deg] translate-x-1/4 pointer-events-none z-0"></div>
+
+    <div class="container-custom relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+        
+        <div class="space-y-10 reveal-element">
+          <div>
+            <span class="text-galeazzi-red text-[10px] font-bold uppercase tracking-[0.25em] block mb-4">Atención Inmediata</span>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-heading text-white tracking-tight leading-[1.1] mb-6">
+              Inicie su reclamo <br/>
+              <span class="italic text-galeazzi-red font-normal">hoy mismo.</span>
+            </h2>
+            <p class="text-white/60 font-light text-base leading-relaxed max-w-md">
+              Las ART y los empleadores apuestan al desgaste. Tome acción legal con un equipo especializado. La primera evaluación de su caso es 100% confidencial y sin cargo.
+            </p>
+          </div>
+
+          <div class="space-y-8 pt-6 border-t border-white/10">
+            
+            <div class="flex items-start gap-5 group">
+              <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center text-galeazzi-red shrink-0 border border-white/10 group-hover:bg-galeazzi-red group-hover:text-white transition-colors duration-300">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+              </div>
+              <div>
+                <span class="block text-[10px] uppercase tracking-[0.2em] text-white/40 font-bold mb-1">Teléfono / WhatsApp</span>
+                <a href="https://wa.me/5491100000000" class="text-2xl font-heading text-white hover:text-galeazzi-red transition-colors">+54 9 11 XXXX-XXXX</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-5 group">
+              <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center text-galeazzi-red shrink-0 border border-white/10 group-hover:bg-galeazzi-red group-hover:text-white transition-colors duration-300">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+              </div>
+              <div>
+                <span class="block text-[10px] uppercase tracking-[0.2em] text-white/40 font-bold mb-1">Correo Electrónico</span>
+                <a href="mailto:consultas@estudiogaleazzi.com" class="text-lg font-heading text-white hover:text-galeazzi-red transition-colors">consultas@estudiogaleazzi.com</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-5 group">
+              <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center text-galeazzi-red shrink-0 border border-white/10 group-hover:bg-galeazzi-red group-hover:text-white transition-colors duration-300">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+              </div>
+              <div>
+                <span class="block text-[10px] uppercase tracking-[0.2em] text-white/40 font-bold mb-1">Oficina Central</span>
+                <p class="text-white/80 font-light text-sm mt-1">Av. Corrientes 1234, CABA.<br/><span class="text-galeazzi-red">Atención exclusivamente con cita previa.</span></p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-8 lg:p-10 shadow-2xl reveal-element delay-200">
+          <h3 class="text-2xl font-heading font-bold text-white mb-8">Solicitar Evaluación</h3>
+          
+          <form class="space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div class="space-y-2">
+                <label class="text-[10px] uppercase tracking-widest text-white/50 pl-1">Nombre Completo</label>
+                <input type="text" placeholder="Ej. Juan Pérez" class="w-full bg-white/5 border border-white/10 text-white placeholder:text-white/20 px-4 py-3 text-sm focus:outline-none focus:border-galeazzi-red focus:bg-white/10 transition-colors rounded-sm">
+              </div>
+              <div class="space-y-2">
+                <label class="text-[10px] uppercase tracking-widest text-white/50 pl-1">Teléfono / Celular</label>
+                <input type="tel" placeholder="Código de área + Número" class="w-full bg-white/5 border border-white/10 text-white placeholder:text-white/20 px-4 py-3 text-sm focus:outline-none focus:border-galeazzi-red focus:bg-white/10 transition-colors rounded-sm">
+              </div>
+            </div>
+            
+            <div class="space-y-2">
+              <label class="text-[10px] uppercase tracking-widest text-white/50 pl-1">Tipo de Consulta</label>
+              <div class="relative">
+                <select class="w-full bg-galeazzi-slate border border-white/10 text-white px-4 py-3 text-sm focus:outline-none focus:border-galeazzi-red transition-colors appearance-none rounded-sm">
+                  <option value="" disabled selected>Seleccione el motivo principal</option>
+                  <option value="art">Accidente de Trabajo / Enfermedad Profesional</option>
+                  <option value="despido">Despido / Trabajo no registrado</option>
+                  <option value="salarial">Diferencias Salariales / Horas extras</option>
+                  <option value="otro">Otro motivo laboral</option>
+                </select>
+                <div class="absolute inset-y-0 right-4 flex items-center pointer-events-none text-galeazzi-red">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-2">
+              <label class="text-[10px] uppercase tracking-widest text-white/50 pl-1">Breve descripción del caso</label>
+              <textarea rows="4" placeholder="Describa brevemente qué sucedió..." class="w-full bg-white/5 border border-white/10 text-white placeholder:text-white/20 px-4 py-3 text-sm focus:outline-none focus:border-galeazzi-red focus:bg-white/10 transition-colors resize-none rounded-sm"></textarea>
+            </div>
+
+            <button type="button" class="btn-red w-full mt-2 shadow-lg shadow-galeazzi-red/20">
+              Enviar Consulta Segura
+            </button>
+            <p class="text-[9px] text-white/30 text-center uppercase tracking-[0.15em] mt-6 flex items-center justify-center gap-2">
+              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+              Sus datos están protegidos bajo estricto secreto profesional.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <style>
+    /* Estado Abierto (is-active) inyectado por JavaScript */
+    .accordion-item.is-active {
+      border-left-color: var(--color-galeazzi-red);
+      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); /* shadow-xl */
+    }
+    
+    /* El truco mágico: expandir la grilla oculta a 1fr */
+    .accordion-item.is-active .accordion-content {
+      grid-template-rows: 1fr;
+    }
+    
+    /* Rotar la flechita */
+    .accordion-item.is-active .accordion-chevron {
+      transform: rotate(180deg);
+      color: var(--color-galeazzi-red);
+    }
+    
+    /* Pintar el ícono de rojo sólido */
+    .accordion-item.is-active .accordion-icon {
+      background-color: var(--color-galeazzi-red);
+      color: #ffffff;
+    }
+    
+    /* Pintar el título */
+    .accordion-item.is-active .accordion-title {
+      color: var(--color-galeazzi-red);
+    }
+  </style>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const accordions = document.querySelectorAll('.accordion-item');
+
+      accordions.forEach(acc => {
+        // Al hacer clic en cualquier parte de la tarjeta
+        acc.addEventListener('click', () => {
+          
+          // 1. Cierra todas las demás tarjetas primero
+          accordions.forEach(other => {
+            if (other !== acc) {
+              other.classList.remove('is-active');
+            }
+          });
+
+          // 2. Abre (o cierra) la tarjeta que tocaste
+          acc.classList.toggle('is-active');
+        });
+      });
+    });
+  </script>
+
+</Layout>
